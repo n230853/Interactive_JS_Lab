@@ -1,4 +1,4 @@
-#Interactive JavaScript Lab
+# Interactive JavaScript Lab
 
 ## About the Project
 
